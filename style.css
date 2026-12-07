@@ -1,0 +1,215 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: whitesmoke;
+    color: black;
+    padding: 20px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkslategray;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+#live-counter{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.toolbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid lightgray;
+    margin-bottom: 20px;
+}
+.add-group, .filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+input, select, button {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid silver;
+  border-radius: 4px;
+}
+button{
+    cursor: pointer;
+    background-color: royalblue;
+    color: white;
+    border: none;
+}
+button:hover{
+    background-color: dodgerblue;
+}
+#dark-mode-btn{
+    background-color: dimgray;
+}
+.board{
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.column{
+    flex: 1;
+    background-color: gainsboro;
+    border-radius: 6px;
+    padding: 15px;
+    min-height: 400px;
+}
+.column-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid silver;
+
+}
+.count-badge {
+  background-color: darkslategray;
+  color: white;
+  padding: 3px 9px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+.empty-msg {
+  text-align: center;
+  color: gray;
+  font-style: italic;
+  margin-top: 30px;
+}
+.task-card {
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px gray;
+}
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.task-title {
+  font-size: 16px;
+  font-weight: bold;
+  word-break: break-word;
+}
+.badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+.badge-Low {
+  background-color: green;
+}
+.badge-Medium {
+  background-color: orange;
+}
+
+.badge-High {
+  background-color: red;
+}
+
+.task-time {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 10px;
+}
+.card-actions {
+  display: none; 
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.card-actions button {
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.btn-move {
+  background-color: slategray;
+}
+
+.btn-move:disabled {
+  background-color: silver;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-edit, .btn-save {
+  background-color: seagreen;
+}
+
+.btn-delete, .btn-cancel {
+  background-color: crimson;
+}
+.edit-input {
+  width: 100%;
+  margin-bottom: 8px;
+}
+#list-done .task-card {
+  opacity: 0.75;
+}
+
+#list-done .task-title {
+  text-decoration: line-through;
+  color: dimgray;
+}
+body.dark-mode {
+  background-color: black;
+  color: white;
+}
+
+body.dark-mode .toolbar,
+body.dark-mode .task-card {
+  background-color: darkslategray;
+  border-color: dimgray;
+  color: white;
+}
+body.dark-mode .column {
+  background-color: dimgray;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+  background-color: gray;
+  color: white;
+  border-color: silver;
+}
+@media (max-width: 767px) {
+  .board {
+    flex-direction: column;
+  }
+
+  .column {
+    width: 100%;
+    min-height: auto;
+  }
+}
+
+
+
